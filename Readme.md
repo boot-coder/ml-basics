@@ -21,6 +21,7 @@ ml-basics/
 ├── 00-learning-map/
 │   └── README.md
 ├── 01-foundations/
+│   └── README.md
 ├── 02-data-and-problem-framing/
 ├── 03-supervised-learning/
 ├── 04-model-evaluation/
@@ -60,7 +61,7 @@ The model is only one part of the system. Good problem framing, a trustworthy ev
 | Stage | Module | You should be able to… |
 |---|---|---|
 | 0 | Learning map and setup | Reproduce an experiment and explain the end-to-end workflow. |
-| 1 | Math, statistics, and Python foundations | Reason about vectors, probability, distributions, and uncertainty. |
+| 1 | [Math, statistics, and Python foundations](01-foundations/README.md) | Reason about vectors, probability, distributions, and uncertainty. |
 | 2 | Data and problem framing | Turn a vague goal into a target, prediction unit, and validation strategy. |
 | 3 | Supervised learning | Train and explain regression, classification, and tree-based models. |
 | 4 | Model evaluation | Choose metrics, validation schemes, thresholds, and error analyses correctly. |
@@ -84,7 +85,7 @@ The model is only one part of the system. Good problem framing, a trustworthy ev
 
 **Checkpoint:** Explain the difference between training a model and building a useful ML solution.
 
-### 1. Math, statistics, and Python foundations
+### 1. [Math, statistics, and Python foundations](01-foundations/README.md)
 
 - **Linear algebra:** scalars, vectors, matrices, dot products, norms, matrix multiplication, dimensions.
 - **Calculus:** derivatives, partial derivatives, gradients, chain rule, and the intuition behind gradient descent.
