@@ -8,6 +8,8 @@ A practical, interview-ready path from first principles to building, evaluating,
 
 Follow the modules in order. Each module should eventually have concise notes, runnable examples, exercises, and interview questions. Keep diagrams and figures in `assets/`; link them from the relevant lesson.
 
+Start with the [00 — Learning Map](00-learning-map/README.md) for the course flow, study loop, and progress checkpoints.
+
 ### Suggested repository structure
 
 ```text
@@ -17,6 +19,7 @@ ml-basics/
 │   ├── diagrams/
 │   └── images/
 ├── 00-learning-map/
+│   └── README.md
 ├── 01-foundations/
 ├── 02-data-and-problem-framing/
 ├── 03-supervised-learning/
